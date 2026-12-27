@@ -20,6 +20,6 @@
 
 | Patch | Details |
 |---|---|
-| **AttaPoll local VPN detection** | Changes local VPN status checks in AttaPoll and AppsFlyer. Server-side checks may still apply. Utilize other patches. Doesn't work alone. This patch only edits the local app and does not bypass signatures. Google sign-in won't work; use email sign-in instead. |
+| **AttaPoll local VPN detection** | Changes local VPN status checks in AttaPoll and AppsFlyer for AttaPoll 6.6.3. Server-side checks may still apply. Use Morphe patches. Doesn't work alone. Google sign-in won't work, tried microgre - didnt work; use email sign-in instead |
 
 ---

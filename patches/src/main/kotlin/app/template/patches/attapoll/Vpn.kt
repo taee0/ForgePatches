@@ -14,9 +14,7 @@ import com.android.tools.smali.dexlib2.iface.reference.StringReference
 @Suppress("unused")
 val vpnReporting = patch(
     name = "AttaPoll local VPN detection",
-    description = "Changes local VPN status checks in AttaPoll and AppsFlyer for AttaPoll 6.6.3. Server-side checks may still apply.
-
-Utilize other patches (Morphe Patches: Change installer source, Spoof signature). Doesn't work alone. Google sign-in won't work, tried microgre - didnt work; use email sign-in instead",
+    description = "Changes local VPN status checks in AttaPoll and AppsFlyer for AttaPoll 6.6.3. Server-side checks may still apply.\n\nUse Morphe patches. Doesn't work alone. Google sign-in won't work, tried microgre - didnt work; use email sign-in instead",
     default = true
 ) {
     compatibleWith(Compatibility(name = "AttaPoll", packageName = "com.requapp.requ",
