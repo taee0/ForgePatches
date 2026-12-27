@@ -10,7 +10,7 @@ Adds **Indefinitely** to the pause duration menu for AdGuard for Android 4.16.3.
 
 Changes local VPN status checks in AttaPoll and AppsFlyer for AttaPoll 6.6.3. Server-side checks may still apply.
 
-Utilize other patches. Doesn't work alone. This patch only edits the local app and does not bypass signatures. Google sign-in won't work; use email sign-in instead.
+Utilize other patches (Morphe Patches, Change installer source, Spoof signature). Doesn't work alone. Google sign-in won't work, tried microgre - didnt work 🫤; use email sign-in instead.
 
 To add the patch source in Morphe, use `https://github.com/taee0/ForgePatches`.
 
