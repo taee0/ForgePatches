@@ -1,7 +1,7 @@
 {
-  "created_at": "2027-01-01T15:26:03",
-  "description": "## [1.4.1](https://github.com/taee0/ForgePatches/compare/v1.4.0...v1.4.1) (2027-01-01)\n\n### 🐛 Bug Fixes\n\n* **redact:** make the account limit unlimited ([72d6f48](https://github.com/taee0/ForgePatches/commit/72d6f4880f12e542a90c5e80719181a75cf5994e))",
-  "download_url": "https://github.com/taee0/ForgePatches/releases/download/v1.4.1/patches-1.4.1.mpp",
+  "created_at": "2027-01-01T15:53:46",
+  "description": "## [1.4.2](https://github.com/taee0/ForgePatches/compare/v1.4.1...v1.4.2) (2027-01-01)\n\n### 🐛 Bug Fixes\n\n* **redact:** stop the startup patch eating move-result-object ([0c6a5ff](https://github.com/taee0/ForgePatches/commit/0c6a5ff8043a30f74e700ab2f54f584defb9d8a2))",
+  "download_url": "https://github.com/taee0/ForgePatches/releases/download/v1.4.2/patches-1.4.2.mpp",
   "signature_download_url": "",
-  "version": "1.4.1"
+  "version": "1.4.2"
 }

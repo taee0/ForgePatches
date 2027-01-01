@@ -1,3 +1,9 @@
+## [1.4.2](https://github.com/taee0/ForgePatches/compare/v1.4.1...v1.4.2) (2027-01-01)
+
+### 🐛 Bug Fixes
+
+* **redact:** stop the startup patch eating move-result-object ([0c6a5ff](https://github.com/taee0/ForgePatches/commit/0c6a5ff8043a30f74e700ab2f54f584defb9d8a2))
+
 ## [1.4.1](https://github.com/taee0/ForgePatches/compare/v1.4.0...v1.4.1) (2027-01-01)
 
 ### 🐛 Bug Fixes
