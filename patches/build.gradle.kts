@@ -13,14 +13,13 @@ plugins {
 group = "app.template"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
         name = "ForgePatches"
-        description = "Morphe patches"
+        description = "Custom Morphe patches by gimmejimmi"
         source = "https://github.com/taee0/ForgePatches"
         author = "gimmejimmi"
-        contact = "na"
-        website = "na"
+        contact = "https://github.com/taee0/ForgePatches/issues"
+        website = "https://github.com/taee0/ForgePatches"
         license = "GPLv3"
     }
 }
@@ -118,5 +117,18 @@ tasks {
     // Used by gradle-semantic-release-plugin.
     publish {
         dependsOn("generatePatchesList")
+    }
+}
+
+// Include the tested Redact patch bytecode and assets without modifying them.
+tasks.jar {
+    val redactBundle = layout.projectDirectory.file("vendor/redact-local.mpp")
+    val mergeScript = layout.projectDirectory.file("scripts/include_redact.py")
+    inputs.files(redactBundle, mergeScript)
+    doLast {
+        val process = ProcessBuilder("python3", mergeScript.asFile.absolutePath,
+            archiveFile.get().asFile.absolutePath, redactBundle.asFile.absolutePath)
+            .inheritIO().start()
+        check(process.waitFor() == 0) { "Failed to include the Redact patches" }
     }
 }
