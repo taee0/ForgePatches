@@ -29,7 +29,6 @@ These patches target **BeFriend 11.7.3**:
 - **Hide online status and read receipts** — prevents the app from uploading read-receipt timestamps and forces the profile’s “show online” setting off. The presence connection itself remains active; this changes the profile setting, not the connection.
 - **MicroG support** — adapts the app’s Google Play services references and checks for Morphe MicroG, including the Google sign-in token option. Morphe MicroG must be installed and configured. This patch does not supply a Google account, grant app access, or guarantee that Google sign-in will succeed.
 - **Bypass PairIP license check** — skips PairIP’s local check that the app was installed by the Play Store. It does not grant a server-side license or subscription.
-- **Upload photo for pose verification** — replaces the live camera capture step with a photo picker and passes the selected image through the app’s normal pose-verification upload flow. It does not skip verification.
 - **Unlock BeFriend+ and BeFriendX** — makes the client’s role decoder return every role, bypassing the app’s local subscription feature checks. It does not grant server-side entitlements or guarantee that subscription services will work.
 
 ## purp: client patches
