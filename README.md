@@ -22,6 +22,10 @@ These patches target the Redact **0.27.1 XAPK** and are enabled by default:
 - **Local premium and Play license** — maps the app to its Ultimate plan locally and skips Play license checks.
 - **Discord Leave servers** — adds **Leave servers** to Discord’s New cleanup scope using Redact’s native cleanup workflow.
 
+## BeFriend and purp
+
+The bundle also includes the existing BeFriend 11.7.3 and purp 8.0.2 patches. The purp face-verification patch changes the client flow only; it does not change server-side verification status.
+
 To add the patch source in Morphe, use `https://github.com/taee0/ForgePatches`.
 
 Using patches from multiple sources together may cause conflicts.
